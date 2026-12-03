@@ -1,6 +1,6 @@
 # OdinCore
 
-Plataforma SaaS en la nube para la gestión de control de acceso, visitantes, vehículos, paquetería y novedades en sedes residenciales, empresariales y universitarias.
+Plataforma SaaS de Control de Acceso y Operación Inteligente
 
 > **Estado:** fase de descubrimiento completada. Preparación del MVP.
 
