@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="es" data-api="/api">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0600ff">
+    <meta name="description" content="Controla el acceso de tu sede desde la nube con OdinCore. Gestiona visitantes, vehículos, paquetería y novedades en un solo lugar.">
+    <title>OdinCore | Control de acceso y operación</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script type="module" src="../js/controlador.js"></script>
+</head>
+<body>
+    <a class="enlace-saltar" href="#contenido-principal">Saltar al contenido</a>
+    <div class="mensaje-global" id="mensaje-global" role="alert" hidden></div>
+    <div id="sitio-publico">
+    <header class="encabezado">
+        <div class="contenedor encabezado-contenido">
+            <a class="marca" href="#inicio" aria-label="OdinCore, ir al inicio">
+                <img class="marca-isotipo" src="../../DOCS/07_Mockups/00_Colores/png_isotipo_est_tico.png" alt="">
+                <span class="marca-texto"><span>Odin</span><span>Core</span></span>
+            </a>
+            <button class="boton-menu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navegacion-principal">
+                <span class="texto-oculto">Abrir menú</span>
+                <span aria-hidden="true">☰</span>
+            </button>
+            <nav class="navegacion" id="navegacion-principal" aria-label="Navegación principal">
+                <a href="#producto">Producto</a>
+                <a href="#soluciones">Soluciones</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+            <div class="acciones-encabezado">
+                <button class="boton boton-secundario boton-abrir-sesion" type="button">Iniciar sesión</button>
+                <a class="boton boton-principal" href="#solicitar-demo">Solicitar demo</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="contenido-principal">
+        <section class="seccion-portada" id="inicio">
+            <div class="contenedor portada-contenido">
+                <div class="portada-texto">
+                    <p class="etiqueta-superior">Control de acceso y operación inteligente</p>
+                    <h1>Controla el acceso de tu sede desde la nube</h1>
+                    <p>Gestiona visitantes, vehículos, paquetería y novedades en un solo lugar, con una operación ágil en portería.</p>
+                    <div class="grupo-botones">
+                        <a class="boton boton-principal" href="#solicitar-demo">Solicitar demo</a>
+                        <a class="boton boton-secundario" href="#como-funciona">Ver cómo funciona</a>
+                    </div>
+                    <p class="portada-confianza"><span class="punto-en-linea" aria-hidden="true"></span> Una operación conectada, clara y trazable</p>
+                </div>
+                <div class="vista-previa" aria-label="Vista previa del panel de operación">
+                    <div class="vista-previa-cabecera">
+                        <div>
+                            <span class="texto-suave">Portería principal</span>
+                            <h2>Torre Empresarial</h2>
+                        </div>
+                        <span class="estado estado-en-linea"><span aria-hidden="true">●</span> En línea</span>
+                    </div>
+                    <div class="vista-previa-metricas">
+                        <div class="metrica"><strong>128</strong><span>Ingresos</span></div>
+                        <div class="metrica"><strong>14</strong><span>Paquetes</span></div>
+                    </div>
+                    <div class="vista-previa-lista">
+                        <div><span class="avatar">LM</span><span><strong>Laura Martínez</strong><small>Visitante · Torre A</small></span><span class="marca-aprobado">Aprobado</span></div>
+                        <div><span class="avatar avatar-lila">CR</span><span><strong>Carlos Ramírez</strong><small>Proveedor · Recepción</small></span><span class="marca-aprobado">Registrado</span></div>
+                    </div>
+                    <a class="boton boton-principal boton-ancho" href="#producto"><span aria-hidden="true">▦</span> Explorar plataforma</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion" id="producto">
+            <div class="contenedor">
+                <div class="encabezado-seccion">
+                    <p class="etiqueta-superior">Una operación más sencilla</p>
+                    <h2>Lo que hoy frena tu portería</h2>
+                    <p>Menos tareas dispersas. Más contexto para cada movimiento en tu sede.</p>
+                </div>
+                <div class="rejilla-tarjetas rejilla-tres">
+                    <article class="tarjeta tarjeta-problema">
+                        <span class="icono-tarjeta icono-error" aria-hidden="true">×</span>
+                        <h3>Registros sin contexto</h3>
+                        <p>Las entradas quedan anotadas sin observaciones, detalle de equipos ni respaldo fotográfico.</p>
+                    </article>
+                    <article class="tarjeta tarjeta-problema">
+                        <span class="icono-tarjeta" aria-hidden="true">↗</span>
+                        <h3>Procesos manuales</h3>
+                        <p>Visitantes, paquetes y novedades se atienden entre llamadas, mensajes y registros difíciles de consultar.</p>
+                    </article>
+                    <article class="tarjeta tarjeta-problema">
+                        <span class="icono-tarjeta" aria-hidden="true">▤</span>
+                        <h3>Información dispersa</h3>
+                        <p>Consolida la operación y consulta reportes sin depender de sistemas locales complejos.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion seccion-tinte" id="como-funciona">
+            <div class="contenedor">
+                <div class="encabezado-seccion">
+                    <p class="etiqueta-superior">Un flujo claro para cada ingreso</p>
+                    <h2>Cómo funciona</h2>
+                </div>
+                <ol class="rejilla-tarjetas rejilla-cuatro pasos">
+                    <li class="tarjeta tarjeta-paso"><span class="numero-paso">01 <span aria-hidden="true">⌗</span></span><h3>Se crea la invitación</h3><p>El anfitrión genera un pase temporal desde su celular.</p></li>
+                    <li class="tarjeta tarjeta-paso"><span class="numero-paso">02 <span aria-hidden="true">▣</span></span><h3>Verificación en portería</h3><p>El visitante presenta su QR o código y verifica su identidad.</p></li>
+                    <li class="tarjeta tarjeta-paso"><span class="numero-paso">03 <span aria-hidden="true">☑</span></span><h3>Registro con contexto</h3><p>El equipo valida el acceso y registra observaciones relevantes.</p></li>
+                    <li class="tarjeta tarjeta-paso"><span class="numero-paso">04 <span aria-hidden="true">♧</span></span><h3>Aviso inmediato</h3><p>El anfitrión recibe una notificación en su canal preferido.</p></li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="seccion" id="soluciones">
+            <div class="contenedor">
+                <div class="encabezado-seccion encabezado-con-filtros">
+                    <div><p class="etiqueta-superior">Una solución para cada sede</p><h2>Soluciones por tipo de organización</h2></div>
+                    <div class="filtros-soluciones" role="group" aria-label="Filtrar soluciones">
+                        <button class="filtro-solucion filtro-activo" type="button" data-filtro="todas" aria-pressed="true">Todas</button>
+                        <button class="filtro-solucion" type="button" data-filtro="conjuntos" aria-pressed="false">Conjuntos</button>
+                        <button class="filtro-solucion" type="button" data-filtro="empresas" aria-pressed="false">Empresas</button>
+                        <button class="filtro-solucion" type="button" data-filtro="universidades" aria-pressed="false">Universidades</button>
+                    </div>
+                </div>
+                <div class="rejilla-tarjetas rejilla-tres">
+                    <article class="tarjeta tarjeta-solucion" data-tipo="conjuntos">
+                        <span class="icono-tarjeta" aria-hidden="true">▦</span><h3>Conjuntos residenciales</h3>
+                        <p>Residentes, unidades, paquetería y visitantes con autorizaciones rápidas desde el celular.</p>
+                        <a class="enlace-tarjeta" href="#solicitar-demo" data-seleccion-organizacion="Conjunto residencial">Ver solución <span aria-hidden="true">→</span></a>
+                    </article>
+                    <article class="tarjeta tarjeta-solucion" data-tipo="empresas">
+                        <span class="icono-tarjeta" aria-hidden="true">▤</span><h3>Empresas</h3>
+                        <p>Empleados, áreas, contratistas y proveedores con motivo de visita y registro centralizado.</p>
+                        <a class="enlace-tarjeta" href="#solicitar-demo" data-seleccion-organizacion="Empresa">Ver solución <span aria-hidden="true">→</span></a>
+                    </article>
+                    <article class="tarjeta tarjeta-solucion" data-tipo="universidades">
+                        <span class="icono-tarjeta" aria-hidden="true">◇</span><h3>Universidades</h3>
+                        <p>Estudiantes, facultades, visitantes y control de acceso ágil en múltiples porterías del campus.</p>
+                        <a class="enlace-tarjeta" href="#solicitar-demo" data-seleccion-organizacion="Universidad">Ver solución <span aria-hidden="true">→</span></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion seccion-tinte">
+            <div class="contenedor">
+                <div class="encabezado-seccion"><p class="etiqueta-superior">Diseñado para el día a día</p><h2>Beneficios clave</h2></div>
+                <div class="rejilla-tarjetas rejilla-cuatro beneficios">
+                    <article class="tarjeta tarjeta-beneficio"><span aria-hidden="true">✓</span><p>Registro con contexto en cada ingreso</p></article>
+                    <article class="tarjeta tarjeta-beneficio"><span aria-hidden="true">↝</span><p>Continúa la operación en portería sin conexión</p></article>
+                    <article class="tarjeta tarjeta-beneficio"><span aria-hidden="true">↓</span><p>Reportes exportables para la administración</p></article>
+                    <article class="tarjeta tarjeta-beneficio"><span aria-hidden="true">▣</span><p>Preparado para coexistir con cámaras y torniquetes existentes</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <div class="contenedor rejilla-informacion">
+                <article class="tarjeta tarjeta-informacion">
+                    <p class="etiqueta-superior">Siempre en contacto</p><h2>Notificaciones multicanal</h2>
+                    <p>Avisos por el canal que cada persona prefiere.</p>
+                    <div class="canales-notificacion"><span>▣ <small>WhatsApp</small></span><span>▤ <small>SMS</small></span><span>✉ <small>Correo</small></span><span>♧ <small>Push</small></span></div>
+                </article>
+                <article class="tarjeta tarjeta-informacion">
+                    <p class="etiqueta-superior">Tus datos, con cuidado</p><h2>Seguridad y privacidad</h2>
+                    <ul class="lista-seguridad">
+                        <li>Acceso según el rol de cada usuario.</li>
+                        <li>Registro de auditoría de cambios.</li>
+                        <li>Tratamiento responsable de los datos personales.</li>
+                    </ul>
+                    <a class="enlace-texto" href="#aviso-privacidad">Consulta el aviso de privacidad</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="seccion seccion-tinte" id="solicitar-demo">
+            <div class="contenedor contenedor-formulario">
+                <div class="encabezado-seccion">
+                    <p class="etiqueta-superior">Conoce OdinCore en acción</p>
+                    <h2>Solicitar demo</h2>
+                    <p>Cuéntanos sobre tu sede y coordinamos una demostración en vivo.</p>
+                </div>
+                <form class="formulario formulario-demo" id="formulario-demo" novalidate>
+                    <div class="rejilla-formulario">
+                        <label class="campo-formulario">Nombre completo
+                            <input name="nombre" autocomplete="name" required maxlength="120" placeholder="Ej. Laura Castañeda">
+                            <span class="error-campo" aria-live="polite"></span>
+                        </label>
+                        <label class="campo-formulario">Organización
+                            <input name="organizacion" autocomplete="organization" required maxlength="160" placeholder="Ej. Torre Meridiano">
+                            <span class="error-campo" aria-live="polite"></span>
+                        </label>
+                        <label class="campo-formulario">Tipo de organización
+                            <select name="tipoOrganizacion" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="Conjunto residencial">Conjunto residencial</option>
+                                <option value="Empresa">Empresa</option>
+                                <option value="Universidad">Universidad</option>
+                            </select>
+                            <span class="error-campo" aria-live="polite"></span>
+                        </label>
+                        <label class="campo-formulario">Ingresos diarios aproximados
+                            <select name="ingresosDiarios" required>
+                                <option value="">Selecciona un rango</option>
+                                <option value="Menos de 50">Menos de 50</option>
+                                <option value="50 a 200">50 a 200</option>
+                                <option value="201 a 500">201 a 500</option>
+                                <option value="Más de 500">Más de 500</option>
+                            </select>
+                            <span class="error-campo" aria-live="polite"></span>
+                        </label>
+                        <label class="campo-formulario">Correo electrónico
+                            <input name="correo" type="email" autocomplete="email" required maxlength="254" placeholder="nombre@organizacion.co">
+                            <span class="error-campo" aria-live="polite"></span>
+                        </label>
+                        <label class="campo-formulario">Teléfono <span class="texto-suave">(opcional)</span>
+                            <input name="telefono" type="tel" autocomplete="tel" maxlength="30" placeholder="300 123 4567">
+                            <span class="error-campo" aria-live="polite"></span>
+                        </label>
+                    </div>
+                    <div class="campo-consentimiento">
+                        <input id="consentimiento-demo" name="consentimiento" type="checkbox" required aria-describedby="error-consentimiento">
+                        <label for="consentimiento-demo">Autorizo el tratamiento de mis datos personales según el</label>
+                        <a href="#aviso-privacidad">aviso de privacidad</a>.
+                        <span class="error-campo error-consentimiento" id="error-consentimiento"></span>
+                    </div>
+                    <p class="mensaje-formulario" id="mensaje-demo" role="status" aria-live="polite"></p>
+                    <button class="boton boton-principal boton-ancho" type="submit">Solicitar demo por correo</button>
+                    <p class="nota-formulario">Se abrirá tu aplicación de correo con la solicitud preparada para <a href="mailto:odincore.app@gmail.com">odincore.app@gmail.com</a>. Revisa y envía el mensaje desde allí.</p>
+                </form>
+            </div>
+        </section>
+
+        <section class="seccion" id="preguntas">
+            <div class="contenedor contenedor-preguntas">
+                <div class="encabezado-seccion"><p class="etiqueta-superior">Resolvemos tus dudas</p><h2>Preguntas frecuentes</h2></div>
+                <div class="lista-preguntas">
+                    <details class="pregunta"><summary>¿Qué necesita la instalación?</summary><p>OdinCore funciona desde la nube. El equipo puede ayudarte a revisar los requisitos de conectividad y operación de tu sede.</p></details>
+                    <details class="pregunta"><summary>¿Funciona sin internet?</summary><p>El flujo de portería está diseñado para continuar registrando operaciones sin conexión y sincronizar los cambios cuando se recupere el servicio.</p></details>
+                    <details class="pregunta"><summary>¿El visitante necesita instalar algo?</summary><p>No. El visitante puede presentar su QR o código desde su dispositivo, sin crear una cuenta.</p></details>
+                    <details class="pregunta"><summary>¿Cómo se protegen los datos?</summary><p>La plataforma contempla permisos por rol, registro de auditoría y tratamiento responsable de datos personales. Consulta el aviso de privacidad para conocer más.</p></details>
+                    <details class="pregunta"><summary>¿Es compatible con mi cámara?</summary><p>OdinCore está pensado para coexistir con la infraestructura de cada sede. La compatibilidad específica se revisa durante la evaluación de tu organización.</p></details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie-pagina" id="contacto">
+        <div class="contenedor">
+            <div class="pie-contenido">
+                <a class="marca" href="#inicio" aria-label="OdinCore, volver al inicio">
+                    <img class="marca-isotipo" src="../../DOCS/07_Mockups/00_Colores/png_isotipo_est_tico.png" alt="">
+                    <span class="marca-texto"><span>Odin</span><span>Core</span></span>
+                </a>
+                <nav class="navegacion-pie" aria-label="Enlaces del pie de página">
+                    <a href="#producto">Producto</a><a href="#soluciones">Soluciones</a>
+                    <a href="#aviso-privacidad">Aviso de privacidad</a><a href="#contacto">Contacto</a>
+                </nav>
+                <div class="contactos-whatsapp">
+                    <a href="https://wa.me/573013867935" target="_blank" rel="noopener noreferrer">WhatsApp 301 386 7935</a>
+                    <a href="https://wa.me/573012112236" target="_blank" rel="noopener noreferrer">WhatsApp 301 211 2236</a>
+                    <a href="mailto:odincore.app@gmail.com">odincore.app@gmail.com</a>
+                </div>
+            </div>
+            <p class="pie-legal">© <span id="anio-actual"></span> OdinCore. Todos los derechos reservados.</p>
+            <p class="aviso-privacidad" id="aviso-privacidad"><strong>Aviso de privacidad:</strong> los datos del formulario se incluyen en el mensaje que prepares para solicitar una demo y solo se compartirán al enviarlo. La autorización se solicita conforme a la Ley 1581 de 2012.</p>
+        </div>
+    </footer>
+    </div>
+
+    <section class="aplicacion-mvp" id="aplicacion-mvp" hidden aria-label="Aplicación OdinCore">
+        <aside class="barra-lateral">
+            <a class="marca marca-aplicacion" href="#aplicacion-mvp" aria-label="OdinCore, ir al panel">
+                <img class="marca-isotipo" src="../../DOCS/07_Mockups/00_Colores/png_isotipo_est_tico.png" alt="">
+                <span class="marca-texto"><span>Odin</span><span>Core</span></span>
+                <span class="etiqueta-version">v1.0</span>
+            </a>
+            <nav class="navegacion-aplicacion" id="navegacion-aplicacion" aria-label="Módulos de OdinCore"></nav>
+            <div class="aviso-local">
+                <span class="punto-en-linea" aria-hidden="true"></span>
+                <span>Datos guardados en este dispositivo</span>
+            </div>
+            <button class="boton boton-secundario boton-salir" id="boton-cerrar-sesion" type="button">Cerrar sesión</button>
+        </aside>
+        <div class="zona-aplicacion">
+            <header class="barra-superior-aplicacion">
+                <button class="boton-menu-aplicacion" id="boton-menu-aplicacion" type="button" aria-label="Abrir navegación" aria-expanded="false" aria-controls="navegacion-aplicacion">☰</button>
+                <div class="contexto-aplicacion">
+                    <p class="ruta-aplicacion" id="ruta-aplicacion">OdinCore / Inicio</p>
+                    <div class="datos-sede-aplicacion">
+                        <strong id="nombre-organizacion-aplicacion">Organización</strong>
+                        <label class="selector-sede-contenedor" id="contenedor-selector-sede" hidden>
+                            Sede:
+                            <select class="selector-sede" id="selector-sede"></select>
+                        </label>
+                        <span id="sede-usuario-aplicacion"></span>
+                    </div>
+                </div>
+                <div class="perfil-aplicacion">
+                    <span class="estado estado-local"><span aria-hidden="true">●</span> Modo local</span>
+                    <span class="nombre-perfil" id="nombre-usuario-aplicacion"></span>
+                    <span class="rol-perfil" id="rol-usuario-aplicacion"></span>
+                </div>
+            </header>
+            <main class="contenido-aplicacion" id="contenido-aplicacion" tabindex="-1"></main>
+        </div>
+        <div class="mensaje-aplicacion" id="mensaje-aplicacion" role="status" aria-live="polite" hidden></div>
+    </section>
+
+    <dialog class="dialogo dialogo-entrega" id="dialogo-entrega" aria-labelledby="titulo-entrega">
+        <form class="formulario formulario-entrega" id="formulario-entrega" novalidate>
+            <button class="boton-cerrar" type="button" aria-label="Cerrar confirmación de entrega">×</button>
+            <p class="etiqueta-superior">Confirmación de recepción</p>
+            <h2 id="titulo-entrega">Entregar paquete</h2>
+            <input name="paqueteId" type="hidden">
+            <label class="campo-formulario">Nombre de quien recibe<input name="receptor" required maxlength="120"></label>
+            <label class="campo-formulario">Documento de quien recibe<input name="documentoReceptor" required maxlength="80"></label>
+            <label class="campo-formulario campo-archivo">Foto de entrega<input name="evidencias" type="file" accept="image/*" required data-maximo-fotos="1"><small>La foto se comprime antes de guardarse en este dispositivo.</small></label>
+            <p class="mensaje-formulario" id="mensaje-entrega" role="status" aria-live="polite"></p>
+            <button class="boton boton-principal boton-ancho" type="submit">Guardar entrega</button>
+        </form>
+    </dialog>
+
+    <dialog class="dialogo dialogo-sesion" id="dialogo-sesion" aria-labelledby="titulo-sesion">
+        <form class="formulario formulario-sesion" id="formulario-sesion" novalidate>
+            <button class="boton-cerrar" type="button" aria-label="Cerrar inicio de sesión">×</button>
+            <p class="etiqueta-superior">Acceso a tu organización</p>
+            <h2 id="titulo-sesion">Iniciar sesión</h2>
+            <p class="texto-suave">Acceso de demostración para administrador, vigilante y residente.</p>
+            <label class="campo-formulario">Correo electrónico
+                <input name="correo" type="email" autocomplete="username" required>
+            </label>
+            <label class="campo-formulario">Contraseña
+                <input name="contrasena" type="password" autocomplete="current-password" required>
+            </label>
+            <p class="mensaje-formulario" id="mensaje-sesion" role="status" aria-live="polite"></p>
+            <button class="boton boton-principal boton-ancho" type="submit">Continuar</button>
+            <details class="credenciales-demostracion">
+                <summary>Credenciales de prueba (solo este dispositivo)</summary>
+                <p><strong>Contraseña:</strong> OdinDemo26!</p>
+                <p>Admin: admin@odincore.local</p>
+                <p>Vigilante: vigilante@odincore.local</p>
+                <p>Residente: residente@odincore.local</p>
+            </details>
+            <p class="ayuda-sesion">Datos demostrativos locales; no usar información real ni reutilizar contraseñas.</p>
+            <p class="ayuda-sesion"><a href="#solicitar-demo" class="enlace-ir-demo">Solicita información comercial</a>.</p>
+        </form>
+    </dialog>
+</body>
+</html>
